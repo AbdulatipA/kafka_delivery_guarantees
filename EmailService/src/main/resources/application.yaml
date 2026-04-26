@@ -1,0 +1,23 @@
+spring:
+  application:
+     name: EmailService
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5435/email_db
+    username: user
+    password: password
+  jpa:
+    hibernate:
+      ddl-auto: create
+    show-sql: true
+
+server:
+  port: 8084
+
+kafka:
+  bootstrap-servers: localhost:9092
+  group-id: email-group
+  topics: email-events
+
+
+

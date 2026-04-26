@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: LogService
+
+server:
+  port: 8083
+
+kafka:
+  bootstrap-servers: localhost:9092
+  group-id: log-group
+  topics: log-events
+
